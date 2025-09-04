@@ -1,0 +1,28 @@
+@rootURL = http://localhost:5285
+
+GET {{rootURL}}/api/books
+Accept: application/json
+
+###
+GET {{rootURL}}/api/books/2
+Accept: application/json
+
+###
+POST {{rootURL}}/api/books
+Content-Type: application/json
+{
+  "title": "C# Unlocked",
+  "author": "Alen",
+  "yearPublished": 2024
+}
+###
+PUT {{rootURL}}/api/books/4
+Content-Type: application/json
+{
+  "id": 6,
+  "title": "C# eBook",
+  "author": "Alen",
+  "yearPublished": 2024
+}
+###
+DELETE {{rootURL}}/api/books/4
